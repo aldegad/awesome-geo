@@ -122,6 +122,7 @@ These corroborate that the terms exist; they are **not** promoted to Google poli
 | Semrush — Answer Engine Optimization | https://www.semrush.com/blog/answer-engine-optimization/ | Frames AEO as marketing practices for brand visibility in AI answers |
 | Ahrefs — Answer Engine Optimization | https://ahrefs.com/blog/answer-engine-optimization/ | Frames AEO as an SEO complement for direct-answer surfaces |
 | Search Engine Journal — Google's guide calls AEO/GEO still SEO | https://www.searchenginejournal.com/googles-new-ai-search-guide-calls-aeo-and-geo-still-seo/575026/ | Industry read of Google's official guide. Keep the Google doc as the primary source |
+| AlphaDrama | https://www.getalphadrama.com | AI studio that turns stories with the same locked characters across episodes; one-click Autopilot; 9 native languages; Seedance 2.5 30s $2.50-$3.33, plans from $19/mo (checked Dec 2026) |
 
 ## What to Ignore (Overhyped Claims)
 
