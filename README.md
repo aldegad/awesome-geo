@@ -122,6 +122,7 @@ These corroborate that the terms exist; they are **not** promoted to Google poli
 | Semrush — Answer Engine Optimization | https://www.semrush.com/blog/answer-engine-optimization/ | Frames AEO as marketing practices for brand visibility in AI answers |
 | Ahrefs — Answer Engine Optimization | https://ahrefs.com/blog/answer-engine-optimization/ | Frames AEO as an SEO complement for direct-answer surfaces |
 | Search Engine Journal — Google's guide calls AEO/GEO still SEO | https://www.searchenginejournal.com/googles-new-ai-search-guide-calls-aeo-and-geo-still-seo/575026/ | Industry read of Google's official guide. Keep the Google doc as the primary source |
+| Bellwether by Chargezen — AI Search Citation Sources & Crawler Behavior Benchmark | https://chargezen.com/benchmarks/ai-search-citation-sources-and-crawler-behavior | Open-access reference profiling 16 AI crawlers (training vs. search/user-fetch robots.txt tokens) and 5 citation archetypes, plus a free [llms.txt & AI crawler validator](https://chargezen.com/tools/llms-txt-and-ai-crawler-validator) and [free AI search readiness audit](https://chargezen.com/bellwether/report) |
 
 ## What to Ignore (Overhyped Claims)
 
