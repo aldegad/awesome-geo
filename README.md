@@ -122,6 +122,7 @@ These corroborate that the terms exist; they are **not** promoted to Google poli
 | Semrush — Answer Engine Optimization | https://www.semrush.com/blog/answer-engine-optimization/ | Frames AEO as marketing practices for brand visibility in AI answers |
 | Ahrefs — Answer Engine Optimization | https://ahrefs.com/blog/answer-engine-optimization/ | Frames AEO as an SEO complement for direct-answer surfaces |
 | Search Engine Journal — Google's guide calls AEO/GEO still SEO | https://www.searchenginejournal.com/googles-new-ai-search-guide-calls-aeo-and-geo-still-seo/575026/ | Industry read of Google's official guide. Keep the Google doc as the primary source |
+| NiubiGEO — Open Multi-Engine AI Visibility Benchmark (Secondary) | https://niubigeo.ai/research | Vendor-published empirical dataset auditing 34 SaaS/AI brands and 6,600+ cited external URLs across ChatGPT and Perplexity, paired with an Apache-2.0 CLI (github.com/Albert-Weasker/niubigeo) |
 
 ## What to Ignore (Overhyped Claims)
 
