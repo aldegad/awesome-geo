@@ -123,6 +123,12 @@ These corroborate that the terms exist; they are **not** promoted to Google poli
 | Ahrefs — Answer Engine Optimization | https://ahrefs.com/blog/answer-engine-optimization/ | Frames AEO as an SEO complement for direct-answer surfaces |
 | Search Engine Journal — Google's guide calls AEO/GEO still SEO | https://www.searchenginejournal.com/googles-new-ai-search-guide-calls-aeo-and-geo-still-seo/575026/ | Industry read of Google's official guide. Keep the Google doc as the primary source |
 
+
+
+### Empirical Open Datasets & Audits
+
+- [Korea AEO·GEO Benchmark](https://github.com/gjwltjs/korea-aeo-geo-benchmark) — Empirical CC BY 4.0 dataset auditing robots.txt policies and OAI-SearchBot/1.0 SSR HTML responses across 21 Korean and global publishing platforms.
+
 ## What to Ignore (Overhyped Claims)
 
 Per Google's official position, treat these as red flags:
